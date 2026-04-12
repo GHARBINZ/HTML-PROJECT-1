@@ -3,60 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>S.T.A.R.S. Personnel File | Portfolio</title>
 </head>
-<body>
+<body class="terminal-body">
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <header class="main-header">
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#about">About</a></li>
+                <li class="nav-item"><a href="#work">Work</a></li>
+                <li class="nav-item"><a href="#resume">Resume</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section id="home">
-            <h1>Biohazard Content Management System</h1>
-            <p>Welcome, Recruit. Accessing S.T.A.R.S. encrypted archives...</p>
+    <main class="content-container">
+        <section id="home" class="section">
+            <h1 class="glitch-text">Biohazard Content Management System</h1>
+            <p class="status-alert">Welcome, Recruit. Accessing S.T.A.R.S. encrypted archives...</p>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section id="about">
+        <section id="about" class="section">
             <h2>About the Agent</h2>
             <p>Operative specialized in front-end survival and defensive coding architecture. Currently investigating the outbreak in Raccoon City.</p>
             
             <h3>Surveillance Footage: Incident Report</h3>
-            <video width="700" controls>
-                <source src="RESIDENT EVIL 2 REMAKE - Alpha Team Secret Footage - How William Birkin Became The G Monster - KyKiske7 (1080p, h264).mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+            <div class="video-wrapper">
+                <video width="100%" controls>
+                    <source src="RESIDENT EVIL 2 REMAKE - Alpha Team Secret Footage - How William Birkin Became The G Monster - KyKiske7 (1080p, h264).mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section id="work">
+        <section id="work" class="section">
             <h2>Operational History (Projects)</h2>
-            <ul>
-                <li><strong>Project T-Virus:</strong> A responsive virus-tracking dashboard for Umbrella Corp.</li>
-                <li><strong>Spencer Mansion Layout:</strong> An interactive CSS Grid map of the Arklay Laboratory.</li>
-                <li><strong>Inventory Management System:</strong> A JavaScript-based 8-slot item sorter.</li>
+            <ul class="project-list">
+                <li><span class="highlight">Project T-Virus:</span> A responsive virus-tracking dashboard for Umbrella Corp.</li>
+                <li><span class="highlight">Spencer Mansion Layout:</span> An interactive CSS Grid map of the Arklay Laboratory.</li>
+                <li><span class="highlight">Inventory Management System:</span> A JavaScript-based 8-slot item sorter.</li>
             </ul>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section id="resume">
+        <section id="resume" class="section">
             <h2>Status Report & Training</h2>
-            <p>Download full classified dossier <a href="REMAKE-Raccoon-City.pdf" target="_blank">here (Local Link)</a>.</p>
+            <p>Download full classified dossier <a href="REMAKE-Raccoon-City.pdf" target="_blank" class="download-link">here (Local Link)</a>.</p>
             
             <h3>Skill Matrix</h3>
-            <table border="1">
+            <table class="skill-table">
                 <thead>
                     <tr>
                         <th>Capability</th>
@@ -68,9 +71,17 @@
                         <td>HTML/CSS (Structural Engineering)</td>
                         <td>Expert</td>
                     </tr>
-                    <tr>
+                    <tr>    
                         <td>Zombie Evasion (Debugging)</td>
                         <td>Advanced</td>
                     </tr>
                     <tr>
-                        <td>Herbal Medicine (
+                        <td>Herbal Medicine (Problem Solving)</td>
+                        <td>Intermediate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

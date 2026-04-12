@@ -1,0 +1,98 @@
+/* Base Styles */
+body {
+    background-color: #0d0d0d;
+    color: #00ff41; 
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.content-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.navbar {
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #00ff41;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-item a {
+    color: #00ff41;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-item a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00ff41;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    text-transform: uppercase;
+    border-left: 5px solid #00ff41;
+    padding-left: 15px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #333;
+    margin: 40px 0;
+}
+
+.skill-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.skill-table th, .skill-table td {
+    border: 1px solid #00ff41;
+    padding: 12px;
+    text-align: left;
+}
+
+.skill-table th {
+    background-color: #1a1a1a;
+    color: #00ff41;
+}
+
+
+.highlight {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.status-alert {
+    font-style: italic;
+    color: #888;
+}
+
+.download-link {
+    color: #00ff41;
+    text-decoration: underline;
+}
+
+.video-wrapper {
+    border: 2px solid #333;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+}
